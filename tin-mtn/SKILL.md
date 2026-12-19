@@ -1,9 +1,15 @@
 ---
 name: tin-mtn
-description: Thiết kế và hậu kỳ nội dung YouTube cho Tin MTN (@tinmtn), gồm MV, lofi, nhạc thiền, Shorts, thumbnail, tiêu đề và mô tả. Dùng khi người dùng yêu cầu sản phẩm Tin MTN hoặc muốn áp dụng mẫu hậu kỳ và nhận diện của kênh.
+description: Plan, create, edit, and package Tin MTN music videos, meditation videos, Shorts, thumbnails, and social posts. Use for Tin MTN projects or when the user requests the channel’s style, from research and scripting through final export and publishing copy.
 ---
 
 # Tin MTN
+
+## Choose the production steps
+
+Read the [companion skill map](references/skill-map.md) and select only the steps needed for the requested deliverable. Follow the current brief and approved version. Use the audience’s language for deliverables, including Vietnamese spelling and tone marks. For unrelated channel work, use the general YouTube workflow.
+
+Check which companions and tools are actually available. If a companion is missing, use the map and the production guides below directly. A plan, an editable project and a rendered file are different deliverables. Report exactly which ones were created and verified. Keep source files intact. Get explicit permission before installing software, sending assets to external services, spending credits or publishing.
 
 Đọc [mẫu thiết kế và dựng Tin MTN](references/production.md) khi lên hình ảnh, dựng hoặc làm thumbnail. Dùng bản đã duyệt và brief hiện tại để chọn những quy ước phù hợp với bài và khung hình.
 
