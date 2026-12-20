@@ -1,55 +1,48 @@
-# Tin MTN
+# Social Video Studio
 
-Plan, create, edit, and package Tin MTN music videos, meditation videos, Shorts, thumbnails, and social posts. Use for Tin MTN projects or when the user requests the channel’s style, from research and scripting through final export and publishing copy.
+**Turn one idea into a video, a thumbnail and a social post with Codex.**
 
-[Open the Tin MTN skill](tin-mtn/SKILL.md) · [Browse 49 optional companion skills](tin-mtn/references/skill-map.md) · [Thumbnail guide](THUMBNAIL_STYLE.md)
+Plan a YouTube tutorial, cut a vertical Reel from existing footage, or turn an article into an Instagram carousel. Bring your own language, footage and visual style. Start with a script or storyboard without installing any extra tools.
 
-## Install Tin MTN
-
-Copy the [tin-mtn folder](tin-mtn/) into your Codex skills directory so the entry point is `~/.codex/skills/tin-mtn/SKILL.md`. If you use a custom `CODEX_HOME`, use its `skills` directory. Keep the references folder beside the entry point. Back up local edits before updating.
-
-The skill works on its own for planning and writing. It chooses relevant companions when available. External skills, renderers, fonts and service accounts are installed separately. The workflow includes Vietnamese production guidance and supports English or Vietnamese deliverables.
-
-## Try it
-
-> $tin-mtn Turn this approved music video into a 45-second vertical Short. Keep the original audio, add Vietnamese captions and suggest two title and cover pairs.
-
-> $tin-mtn Build a six-card carousel from this article. Give each card a headline, one supporting fact and a visual direction. Flag any claim that needs a source.
-
-## General YouTube workflow
-
-The [root skill](SKILL.md) remains available separately as `youtube-video-production`. The instructions below apply to that version.
-
-A reusable Codex skill for planning, editing, and packaging YouTube videos and Shorts. It adapts to each channel's language, audience, brand assets, and preferred tools.
+[Get the skill](social-video-studio/) · [See a sample storyboard](social-video-studio/references/short-video-workflow.md) · [Explore 49 optional skills](social-video-studio/references/skill-map.md) · [Tiếng Việt](#tiếng-việt)
 
 ## Install in Codex
 
-Download or clone this repository. Name the resulting directory `youtube-video-production` and copy it into `~/.codex/skills/` or `$CODEX_HOME/skills/` if configured. The installed path should end in `skills/youtube-video-production/SKILL.md`. Reopen Codex if the skill does not appear.
+Paste this request into Codex.
 
-From the directory containing the downloaded folder:
+> Install the social-video-studio skill from https://github.com/maithuongthong-sys/tin-mtn/tree/main/social-video-studio using skill-installer.
 
-```sh
-skill_root="${CODEX_HOME:-$HOME/.codex}/skills"
-mkdir -p "$skill_root"
-if [ ! -e "$skill_root/youtube-video-production" ]; then
-  cp -R youtube-video-production "$skill_root/youtube-video-production"
-else
-  printf '%s\n' "Skill already installed. Review the existing copy before updating."
-fi
-```
+For manual installation, download this repository and copy only the inner `social-video-studio` folder into `~/.codex/skills/` or `$CODEX_HOME/skills/`. Keep the references folder inside it. Open a new Codex session and type `$social-video-studio`.
 
-Editing or design apps are optional. Connect or install the app you want to use when the task calls for it.
+## Try it with a topic
 
-## Examples
+> $social-video-studio I teach phone photography. Write a 20-second Reel showing how window light changes a product photo. Give me four timed shots, captions and a cover idea.
 
-> $youtube-video-production edit this tutorial into a 45-second Short. Keep the original narration and use the attached brand guide for captions.
+| Time | What the viewer sees | On-screen text |
+| --- | --- | --- |
+| 0–3 s | Two photos of the same mug | Same phone. What changed? |
+| 3–8 s | The ceiling light switches off | Start with one light source |
+| 8–14 s | The mug turns toward a window | Look for the soft shadow |
+| 14–20 s | Both photos fill the frame | Which one shows more texture? |
 
-> $youtube-video-production làm thumbnail, tiêu đề và mô tả tiếng Việt cho MV này. Ưu tiên tông màu trong bộ nhận diện đính kèm.
+**Cover idea** — Split the frame between both photos and use the headline “One mug, two moods”.
 
-Share your source video or outline, the audience and language, the requested deliverables, and any restrictions on audio or visuals. Add your brand guide or an approved example when you have one.
+## Bring your own material
 
-## Files
+- **YouTube Shorts and TikTok** — “Find a self-contained 30-second moment in this transcript. Keep the exact quotes and give me a vertical shot list.”
+- **YouTube** — “Suggest three title and thumbnail pairs for this tutorial. Show how each pair answers a different viewer question.”
+- **Instagram** — “Turn this article into five carousel cards. Give each card one takeaway and short alt text.”
 
-- [SKILL.md](SKILL.md) defines the workflow.
-- [references/production.md](references/production.md) gives editing and thumbnail examples by format.
-- [references/short-video-workflow.md](references/short-video-workflow.md) provides eight Vietnamese prompt templates, from topic research to a 30-day publishing plan.
+The skill includes planning guidance and a directory of 49 optional companion skills. Install companions separately when needed. Video rendering requires a compatible editor or renderer. Publishing requires your explicit request.
+
+## Tiếng Việt
+
+Dùng Codex để lên ý tưởng, viết kịch bản, dựng video ngắn và thiết kế ảnh bìa theo phong cách riêng của bạn. Bạn có thể bắt đầu bằng một chủ đề, chưa cần cài thêm 49 skill phụ.
+
+> $social-video-studio Từ bài viết này, soạn kịch bản TikTok 45 giây bằng tiếng Việt, chia cảnh, viết phụ đề và gợi ý ảnh bìa.
+
+## Existing users
+
+The original [Tin MTN channel workflow](tin-mtn/SKILL.md) still uses `$tin-mtn`. The [YouTube production skill](SKILL.md) still uses `$youtube-video-production`. Each can be used independently.
+
+Created by **Tin MTN**. If you try the skill, share the format you made and one step that could be clearer in [GitHub Issues](https://github.com/maithuongthong-sys/tin-mtn/issues).
