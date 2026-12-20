@@ -41,8 +41,12 @@ Dùng Codex để lên ý tưởng, viết kịch bản, dựng video ngắn và
 
 > $social-video-studio Từ bài viết này, soạn kịch bản TikTok 45 giây bằng tiếng Việt, chia cảnh, viết phụ đề và gợi ý ảnh bìa.
 
-## Existing users
+## Other workflows
 
-The original [Tin MTN channel workflow](tin-mtn/SKILL.md) still uses `$tin-mtn`. The [YouTube production skill](SKILL.md) still uses `$youtube-video-production`. Each can be used independently.
+For longer YouTube projects, the [YouTube production skill](SKILL.md) is available separately as `$youtube-video-production`.
 
-Created by **Tin MTN**. If you try the skill, share the format you made and one step that could be clearer in [GitHub Issues](https://github.com/maithuongthong-sys/social-video-studio/issues).
+## Author
+
+Created by **Tin MTN**.
+
+Tried the skill? Share the format you made and one step that could be clearer in [GitHub Issues](https://github.com/maithuongthong-sys/social-video-studio/issues).
