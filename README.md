@@ -4,13 +4,13 @@
 
 Plan a YouTube tutorial, cut a vertical Reel from existing footage, or turn an article into an Instagram carousel. Bring your own language, footage and visual style. Start with a script or storyboard without installing any extra tools.
 
-[Get the skill](social-video-studio/) · [See a sample storyboard](social-video-studio/references/short-video-workflow.md) · [Explore 49 optional skills](social-video-studio/references/skill-map.md) · [Tiếng Việt](#tiếng-việt)
+[Get the skill](https://github.com/maithuongthong-sys/social-video-studio/tree/main/social-video-studio) · [See a sample storyboard](social-video-studio/references/short-video-workflow.md) · [Explore 49 optional skills](social-video-studio/references/skill-map.md) · [Tiếng Việt](#tiếng-việt)
 
 ## Install in Codex
 
 Paste this request into Codex.
 
-> Install the social-video-studio skill from https://github.com/maithuongthong-sys/tin-mtn/tree/main/social-video-studio using skill-installer.
+> Install the social-video-studio skill from https://github.com/maithuongthong-sys/social-video-studio/tree/main/social-video-studio using skill-installer.
 
 For manual installation, download this repository and copy only the inner `social-video-studio` folder into `~/.codex/skills/` or `$CODEX_HOME/skills/`. Keep the references folder inside it. Open a new Codex session and type `$social-video-studio`.
 
@@ -45,4 +45,4 @@ Dùng Codex để lên ý tưởng, viết kịch bản, dựng video ngắn và
 
 The original [Tin MTN channel workflow](tin-mtn/SKILL.md) still uses `$tin-mtn`. The [YouTube production skill](SKILL.md) still uses `$youtube-video-production`. Each can be used independently.
 
-Created by **Tin MTN**. If you try the skill, share the format you made and one step that could be clearer in [GitHub Issues](https://github.com/maithuongthong-sys/tin-mtn/issues).
+Created by **Tin MTN**. If you try the skill, share the format you made and one step that could be clearer in [GitHub Issues](https://github.com/maithuongthong-sys/social-video-studio/issues).
